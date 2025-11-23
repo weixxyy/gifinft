@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="static/css/common.css">
+    <link rel="stylesheet" href="static/css/market.css">
+    <link rel="stylesheet" href="static/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Маркет - GIFINFT</title>
+</head>
+<body>
+    <header class="header">
+        <button class="nav_menu_btn"><img src="static/photo/menu.png" alt="Menu"></button>
+        <nav class="nav_menu">
+            <a href="index.html">Главная</a>
+            <a href="profile.html">Мой профиль</a>
+            <a href="#">О проекте</a>
+            <a href="#">Контакты</a>
+        </nav>
+        <div class='logo_div'>
+            <a href="index.html" style="text-decoration: none;"><h1 class='logo'>GIFINFT</h1></a>
+        </div>
+    </header>
+    <main class="main_content">
+        <div class="market_section">
+            <h2 class="market_title">NFT Маркет</h2>
+            
+            <div class="actions">
+                <button onclick="window.location.href='index.html'">Главная</button>
+                <button onclick="window.location.href='cases.html'">Кейсы</button>
+                <button onclick="window.location.href='exchange.html'">Обмен</button>
+                <button onclick="window.location.href='market.html'">Маркет</button>
+                <button onclick="window.location.href='inventory.html'">Инвентарь</button>
+            </div>
+            
+            <div class="market_container">
+                <div class="market_filters">
+                    <h3 class="filter_title">Фильтры</h3>
+                    
+                    <div class="filter_section">
+                        <h4>Цена</h4>
+                        <div class="price_inputs">
+                            <input type="number" class="price_input" placeholder="От" value="0">
+                            <input type="number" class="price_input" placeholder="До" value="1000000">
+                        </div>
+                    </div>
+                    
+                    <div class="filter_section">
+                        <h4>Редкость</h4>
+                        <div class="filter_checkbox">
+                            <input type="checkbox" id="rarity1" checked>
+                            <label for="rarity1">
+                                <span class="rarity_color" style="background: #8e8e8e;"></span>
+                                Базовый
+                            </label>
+                        </div>
+                        <div class="filter_checkbox">
+                            <input type="checkbox" id="rarity2" checked>
+                            <label for="rarity2">
+                                <span class="rarity_color" style="background: #5c9dd0;"></span>
+                                Редкий
+                            </label>
+                        </div>
+                        <div class="filter_checkbox">
+                            <input type="checkbox" id="rarity3" checked>
+                            <label for="rarity3">
+                                <span class="rarity_color" style="background: #8a5bc8;"></span>
+                                Эпический
+                            </label>
+                        </div>
+                        <div class="filter_checkbox">
+                            <input type="checkbox" id="rarity4" checked>
+                            <label for="rarity4">
+                                <span class="rarity_color" style="background: #ff69b4;"></span>
+                                Легендарный
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="market_content">
+                    <div class="market_grid">
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                        
+                        <div class="nft_card">
+                            <div class="nft_image">
+                                <img src="static/photo/7705305.jpg" alt="NFT">
+                                <div class="nft_badge">-15%</div>
+                            </div>
+                            <div class="nft_info_small">
+                                <p class="nft_price_small">3000 Монет</p>
+                                <p class="nft_name_small">Обезьяна</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="static/script.js" type="text/javascript"></script>
+    <script>
+        const nftCards = document.querySelectorAll('.nft_card');
+        
+        nftCards.forEach(card => {
+            card.addEventListener('click', function() {
+                const price = this.querySelector('.nft_price_small').textContent.split('₽')[0].trim();
+                const nftName = this.querySelector('.nft_name_small').textContent;
+                
+                if (confirm(`Купить NFT "${nftName}" за ${price}₽?`)) {
+                    this.style.opacity = '0.6';
+                    this.style.cursor = 'not-allowed';
+                    alert(`Поздравляем! Вы приобрели NFT: "${nftName}"!`);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

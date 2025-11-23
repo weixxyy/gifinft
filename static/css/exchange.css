@@ -1,0 +1,241 @@
+.exchange_container
+{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.exchange_container .actions
+{
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+.exchange_title
+{
+    color: white;
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0 0 30px 0;
+    text-align: center;
+}
+.exchange_wrapper
+{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+.exchange_side
+{
+    flex: 1;
+    max-width: 400px;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 30px;
+}
+.exchange_side_title
+{
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0 0 25px 0;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.nft_slot
+{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 30px auto;
+    background: rgba(255, 255, 255, 0.08);
+    border: 3px dashed rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.nft_slot.empty
+{
+    flex-direction: column;
+}
+.nft_slot.empty:hover
+{
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+.nft_slot img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.slot_icon
+{
+    font-size: 48px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.5);
+}
+.nft_list
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.nft_item
+{
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+.nft_item:hover
+{
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+.nft_item img
+{
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+.nft_label
+{
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+}
+.exchange_arrow
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    margin-top: 100px;
+}
+.exchange_arrow img
+{
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+.exchange_submit_btn
+{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: block;
+    padding: 18px 40px;
+    border: none;
+    background: linear-gradient(135deg, rgba(255, 140, 0, 0.9), rgba(255, 69, 0, 0.9));
+    border-radius: 16px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.exchange_submit_btn:hover
+{
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, rgba(255, 140, 0, 1), rgba(255, 69, 0, 1));
+}
+@media (max-width: 968px)
+{
+    .exchange_wrapper
+    {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .exchange_side
+    {
+        max-width: 100%;
+        width: 100%;
+    }
+    .exchange_arrow
+    {
+        margin-top: 0;
+        transform: rotate(90deg);
+    }
+}
+@media (max-width: 768px)
+{
+    .exchange_title
+    {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    .nft_slot
+    {
+        width: 160px;
+        height: 160px;
+    }
+    .slot_icon
+    {
+        font-size: 40px;
+    }
+    .nft_list
+    {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+}
+@media (max-width: 480px)
+{
+    .exchange_title
+    {
+        font-size: 24px;
+    }
+    .nft_slot
+    {
+        width: 140px;
+        height: 140px;
+    }
+    .exchange_arrow
+    {
+        width: 60px;
+        height: 60px;
+    }
+    .exchange_arrow img
+    {
+        width: 50%;
+        height: 50%;
+    }
+    .nft_list
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .exchange_submit_btn
+    {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+}
